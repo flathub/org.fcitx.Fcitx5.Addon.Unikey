@@ -23,5 +23,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/fcitx/fcitx5-unikey
-        tag: 5.1.12
-        commit: 304c1964552a01beb9fca1a55407fc091f14761c
+        tag: 5.1.13
+        commit: 10da1299b84c7461e6bee30e296d51bf76327e87
